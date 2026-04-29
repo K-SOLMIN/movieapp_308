@@ -1,0 +1,100 @@
+{
+  "movies" : [
+    {
+      "id" : "1",
+      "title" : "왕과사는 남자",
+      "director" : "장항준",
+      "genre" : ["사극", "드라마"],
+      "caster": ["하정우(주연)", "유해진(조연)", "김성균(조연)"],
+      "poster" : "https://i.namu.wiki/i/8FBkdgAUpZ77yyR7Guo3bnbT8jL1AmETO8-gjrPwIX9hdkVd5YfX3KZJM2OlYx0oPVyoLy0UAft3wiFX8ZllLeqLUuu0_vg5TGvY-QkhxjCutx7kRKQESQcFu2Y0Rp--YC-Yke9Qmd-hLTCT4f8dGA.webp"
+    },
+    {
+      "id" : "2",
+      "title" : "살목지",
+      "director" : "이상민",
+      "genre" : ["호러", "영화"],
+      "caster": ["김고은(주연)", "박정민(조연)", "이수경(조연)"],
+      "poster" : "https://i.namu.wiki/i/1n2qEnetArsV9YQqDqjCkWVPk5tQ13nOnL-s5FJWLBigviaTIGLwCLTYZseAmTD3ee5vQ96vdq7Qh6daNcj38X9HRRjMftvNHo3Eh8LgPQvog4dfP4tXYl9nFDmzcvGebqXOssK4TyrE2r-orbBdTg.webp"
+    },
+    {
+      "id": "3",
+      "title": "범죄도시",
+      "director": "강윤성",
+      "genre": ["액션", "범죄"],
+      "caster": ["마동석(주연)", "윤계상(주연)", "최귀화(조연)"],
+      "poster": "https://i.namu.wiki/i/oQ2DwlKtd56FFO1S8HcQ4i8guNomEOFY-6mX0jx5RPlMYz6H2ySQT9oKvr62UHuFQ0WpcRyHKF1fLkXlSNcMIPvJrbTsr1x9vdzMuJR09FDwwjKYVF5vo3zIPR1TQQEVx80wish01OaBLeYErZ5iKQ.webp"
+    },
+    {
+      "id": "4",
+      "title": "기생충",
+      "director": "봉준호",
+      "genre": ["드라마", "스릴러"],
+      "caster": ["송강호(주연)", "이선균(주연)", "조여정(조연)"],
+      "poster": "https://i.namu.wiki/i/6WjWXy3LLdxtpcttS1roCxdaO5G2kjPUOb0JyQO4PRXMAzx7lst32XJ1LTrQhRPV1PI8WQcO2RQ-cALYf8BKPrNYWW82TsrtaMJ_jnC9v26MzWI1nRAlGGv60_E8qk0cz7otDKWVuzmLReOXI65sDw.webp"
+    },
+    {
+      "id": "5",
+      "title": "극한직업",
+      "director": "이병헌",
+      "genre": ["코미디", "액션"],
+      "caster": ["류승룡(주연)", "이하늬(주연)", "진선규(조연)"],
+      "poster": "https://i.namu.wiki/i/-INV4rXNFY359VPCPa6AZ8WDxdBnJUdgRHB-5JH87bO0c6dsCVoC1sh-97LCDHqFDF2UlxqxDWZak05WsRPA7PVi6OMmUX3dWOkqiPBdrM3Zuu80Sp8W1cACVIzU7Qa8ICJmhIDktOGStKoOs-VQcg.webp"
+    },
+    {
+      "id": "6",
+      "title": "명량",
+      "director": "김한민",
+      "genre": ["사극", "액션"],
+      "caster": ["최민식(주연)", "류승룡(조연)", "조진웅(조연)"],
+      "poster": "https://i.namu.wiki/i/MITeHy9462UijZiMbE6nWCralsSXD66YAemJ018hfTUA2myAt1zQLnt4FBI4dBl0Zb9rTHQZdVsUDd5SqXZW8Qa-mDrHkxKwyXINrgwbKOyOffetZhBLahcwjmqlnSm_XELs0THf5xhjHUQrvTEieA.webp"
+    },
+    {
+      "id": "7",
+      "title": "도둑들",
+      "director": "최동훈",
+      "genre": ["액션", "범죄"],
+      "caster": ["김윤석(주연)", "김혜수(주연)", "이정재(조연)"],
+      "poster": "https://i.namu.wiki/i/JlF9fKL_pxTb3XX5gAFZZKr0TIFW2FX0LY7V9vrt9MA85wlPPgDu7JgB2pAEGz-J7-DsgwWPAdzdz_z1WR7AWz_5fZqqG_XQONrKMnepvZtkHTsDvRHnUAf5Pr8vWyj0-cxTWLR5yR35-DVexPvLbw.webp"
+    },
+    {
+      "id": "8",
+      "title": "부산행",
+      "director": "연상호",
+      "genre": ["호러", "액션"],
+      "caster": ["공유(주연)", "정유미(주연)", "마동석(조연)"],
+      "poster": "https://i.namu.wiki/i/W-Wp6dKIYDCKzzygMP80op8lmg1_sjomoq2hXubvVYLJ3NHmrzWK7fvh-2uNUhfBPnEqQQZfNj0AcVPrEbeDKcPY_XNjeIDDD4wc88gb6E_2Efcd09dFSDuCf9S8pQV0xsURDbyW2TuRos0-I-QA-w.webp"
+    },
+    {
+      "id": "9",
+      "title": "베테랑",
+      "director": "류승완",
+      "genre": ["액션", "범죄"],
+      "caster": ["황정민(주연)", "유아인(주연)", "오달수(조연)"],
+      "poster": "https://i.namu.wiki/i/fnXQUXtZomKozKuPs06MJQdWrSxK5CiLcHOFggLNkvgTtYZB0PNcpfQzVm52ff_7sc2stMOFlFBxnch4w53MkN6GRAf-XiZqBoWZtRn3DjJMZuVWJWKFhs4q3tmm467Z0aU4_80cV1M-nTHKRmD-og.webp"
+    },
+    { 
+      "id": "10",
+      "title": "올드보이",
+      "director": "박찬욱",
+      "genre": ["미스터리", "스릴러"],
+      "caster": ["최민식(주연)", "유지태(주연)", "강혜정(조연)"],
+      "poster": "https://i.namu.wiki/i/PBLnibG-g6gKZzfd3VDUc7XF83r-2rJLoPrvy9T46wSrHaXUc32e3LRjMxuMHwZjLSmDvZlRNh7Cktwvjryt4_BhHc_DOuyLi8ESQUWPYn7EiVeZFNr9S9sC_oWwnImGFEvN7AgsquqhkmFPN2wDRA.webp"
+    },
+    {
+      "id": "11",
+      "title": "택시운전사",
+      "director": "장훈",
+      "genre": ["드라마", "역사"],
+      "caster": ["송강호(주연)", "토마스 크레취만(조연)", "유해진(조연)"],
+      "poster": "https://i.namu.wiki/i/t2vI8wiSDuhdxkXUVGT3hN3Jt0EQas-5W3TgIjwFMfAsrWZYvtLcuIl9v-OGMbVGfhd1T9nFGMaRzc7D5oKtrYg2NZjgvVlQuryLC-zYq-rAPq37eLEsCEPfEyFfQzGOqWFvP2WtA7nyPJ9tIWOlmg.webp"
+    },
+    {
+      "id": "12",
+      "title": "오징어게임",
+      "director": "황동혁",
+      "genre": ["드라마", "스릴러"],
+      "caster": ["이정재(주연)", "박해수(주연)", "정호연(조연)"],
+      "poster": "https://i.namu.wiki/i/pC4ZneDJYecTKYz3heebGXnFJNfpeL79U4mixwMfhM7L6vv6W2pFbSyUt9MXg8iShoIMJYVfKltsSu_bfiYUPibi4xEUBaLvm80lZbHfMlHl5ZbQm6UW0OB1bKrsQUxWBn-kB46x73OBGqg0Jz3F1Q.webp"
+    }
+  ]
+}
